@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T10:55:04.319783+00:00",
+  "timestamp": "2026-12-06T14:55:03.629147+00:00",
   "balance": {
     "cash": 49.78,
     "portfolio": 0.0
@@ -166,7 +166,7 @@
       "notes": "Advisor disabled 2026-05-02"
     }
   },
-  "bot_uptime": "4518h30m",
+  "bot_uptime": "4522h30m",
   "errors_24h": 0,
   "fills_based_position_count": 225
 }
